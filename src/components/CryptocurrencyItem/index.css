@@ -1,0 +1,34 @@
+/* Write your CSS code here */
+.crypto-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #00e7ff;
+}
+
+.crypto-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.crypto-logo {
+  width: 25px;
+  height: 25px;
+}
+
+.crypto-name {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.crypto-values {
+  display: flex;
+  gap: 30px;
+}
+
+.crypto-value {
+  color: #ffffff;
+  font-size: 14px;
+}

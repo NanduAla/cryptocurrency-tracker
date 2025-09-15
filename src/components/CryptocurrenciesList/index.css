@@ -1,0 +1,35 @@
+/* Write your CSS code here */
+.crypto-list-bg {
+  width: 90%;
+  background-color: #092e33;
+  border: 1px solid #00e7ff;
+  border-radius: 8px;
+  margin-top: 20px;
+  padding: 10px;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #00e7ff;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+}
+
+.table-header-title {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.table-header-values {
+  display: flex;
+  gap: 30px;
+}
+
+.crypto-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+}
