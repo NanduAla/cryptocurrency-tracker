@@ -1,4 +1,5 @@
-In this project, let's build a **Cryptocurrency Tracker** by applying the concepts we have learned till now.
+In this project, let's build a **Cryptocurrency Tracker** by applying the concepts we have learned till now. <br/>
+🚀 **Live Deployment:** [View Project](https://nanduommu3rjscpuaf4d.drops.nxtwave.tech)
 
 ### Refer to the image below:
 
