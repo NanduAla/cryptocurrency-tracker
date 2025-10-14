@@ -1,5 +1,5 @@
 In this project, let's build a **Cryptocurrency Tracker** by applying the concepts we have learned till now. <br/>
-🚀 **Live Deployment:** [View Project](https://nanduommu3rjscpuaf4d.drops.nxtwave.tech)
+🚀 **Live Deployment:** [View Project](https://nandualacrypto.ccbp.tech)
 
 ### Refer to the image below:
 
